@@ -1,0 +1,1 @@
+{"schema_version":"0.1","platform_id":"generic","adapter_version":"0.1","declared_at":"2026-12-21T00:00:00Z","capabilities":{"user_interaction":"manual","parallel_execution":"absent","subagent_delegation":"absent","shared_state":"sequential","persistent_state":"sequential","hooks":"absent","structured_output":"emulated","independent_audit":"sequential","human_approval":"manual"}}

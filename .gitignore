@@ -1,0 +1,5 @@
+# Private skills never publish: public skills are allowlist exports only (see public-allowlist.txt)
+private-skills/
+*.private.md
+__pycache__/
+*.pyc
