@@ -23,6 +23,10 @@ This project and all of the author's open-source projects are licensed under MIT
 | [intent-loop](skills/intent-loop/SKILL.md) | IntentLoop 意图闭环（原 grill-plan-swarm）：口语需求变冻结契约。Restate 复述（亲口说 vs 推测）→ Grill 盘问 + Intent Lock → Plan 计划审批 → Execute 自适应执行（单 agent/委派/蜂群，不假装 swarm）→ Audit 独立审计 → Deliver 逐验收标准交付，不符回环。Hybrid：协议 + schemas + 平台 adapters + 零依赖 validators。 |
 | [document-skill](skills/document-skill/SKILL.md) | 文档制作像抽奖：同要求每次格式随机，上下文与思维链还掺进成品。按情景的固定模板库、个性化适配（学校模板/封面/校徽）、上交件零注释、Word+PDF 双版、逐页验收。 |
 
+| [one-image-report](skills/one-image-report/SKILL.md) | 一图汇报：长文汇报没人看、证据散落、旧状态没留图。交付默认形态是汇总图（一张，放不下编号多张）：刊头结论、多尺寸真实截图带来源标注、诚实修复前后对比、方法带实测数字、未验项。旧图开工前截 baseline、不交付时补造；渲染器守卫 fail-closed 拒绝伪造对比。 |
+
+| [human-voice](skills/human-voice/SKILL.md) | Human Voice（人味）：术语堆、分号长句、总结腔，没人这样说话。像真人工程师写的——结论先行、短句、大白话、数字给实测。GitHub 评论/PR/Issue/commit、汇报、聊天默认用；带一个小检查脚本抓明显 AI 味。 |
+
 后续迁入：先复述再动手、声称前验证、密封评测、部署分支安全、额度守卫等日常 agent 工作中沉淀的 skill，清理到可公开后逐个进来。
 
 ## 实测证据：IntentLoop 对比（2026-12-21，开发集）
