@@ -23,6 +23,10 @@ Life-domain skills (resumes, photos, content) live in their own repos. songstack
 | [intent-loop](skills/intent-loop/SKILL.md) | IntentLoop (formerly grill-plan-swarm): informal requests become validated intent. Restate (explicit vs inferred) → Grill + Intent Lock → Plan approval → adaptive Execute (single/delegate/swarm, never fake a swarm) → independent Audit → Deliver per acceptance criteria, looping back on mismatch. Hybrid: protocol + schemas + platform adapters + zero-dependency validators. |
 | [document-skill](skills/document-skill/SKILL.md) | Documents as a lottery: same prompt, random format every time, and context/thinking leaking into the deliverable. Fixed template library per scenario, personalized adaptation (school templates, covers, crests), zero-annotation submissions, Word+PDF pairs, page-by-page verification. |
 
+| [one-image-report](skills/one-image-report/SKILL.md) | Agent reports nobody reads: long text, evidence scattered, before-state never captured. Default delivery form is a visual summary (one image, or numbered few): headline conclusion, multi-size real screenshots with source labels, honest before/after, method with measured numbers, unverified items. Baseline screenshots are captured before fixing, not reconstructed at delivery; a fail-closed renderer refuses fake comparisons. |
+
+| [human-voice](skills/human-voice/SKILL.md) | Agent writing nobody talks like: jargon stacks, semicolon chains, summary voice. Write like a real engineer — conclusion first, short sentences, plain words, measured numbers. Default for GitHub comments/PRs/issues/commits, reports, and chat; includes a small checker that flags the obvious tells. |
+
 More skills migrate in as they are cleaned up for public use: restate-before-acting, verify-before-claiming, sealed evaluation, deploy branch safety, quota guards, and others from daily agent work.
 
 ## Evidence: IntentLoop benchmark (2026-12-21, dev set)
