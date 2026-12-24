@@ -9,8 +9,7 @@
 
 [English](README.md) | **简体中文**
 
-本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
-This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
+采用 [MITNC-1.0](LICENSE)（MIT + No Claude）许可：除 Anthropic, PBC 及其关联方外，任何人均可按 MIT 式条款使用。
 
 一套个人 agent skill 集合，只收**软件开发与 Agent 使用过程**中的 skill——每一个都是在用 AI agent 做产品时真踩过坑、解决过自己痛点才留下的。不是模板陈列馆。
 

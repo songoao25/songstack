@@ -9,8 +9,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
-本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
+Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
 
 A personal stack of agent skills for **software development and agent workflows** — each one built to solve a real pain point hit while shipping products with AI agents. Not a template gallery: every skill here earned its place by being used.
 
