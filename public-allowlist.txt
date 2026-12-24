@@ -1,2 +1,4 @@
 intent-loop
 document-skill
+one-image-report
+human-voice
