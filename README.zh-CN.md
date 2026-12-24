@@ -9,7 +9,8 @@
 
 [English](README.md) | **简体中文**
 
-采用 [MITNC-1.0](LICENSE)（MIT + No Claude）许可：除 Anthropic, PBC 及其关联方外，任何人均可按 MIT 式条款使用。
+本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
+This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
 
 一套个人 agent skill 集合，只收**软件开发与 Agent 使用过程**中的 skill——每一个都是在用 AI agent 做产品时真踩过坑、解决过自己痛点才留下的。不是模板陈列馆。
 
@@ -23,6 +24,8 @@
 | [document-skill](skills/document-skill/SKILL.md) | 文档制作像抽奖：同要求每次格式随机，上下文与思维链还掺进成品。按情景的固定模板库、个性化适配（学校模板/封面/校徽）、上交件零注释、Word+PDF 双版、逐页验收。 |
 
 | [one-image-report](skills/one-image-report/SKILL.md) | 一图汇报：长文汇报没人看、证据散落、旧状态没留图。交付默认形态是汇总图（一张，放不下编号多张）：刊头结论、多尺寸真实截图带来源标注、诚实修复前后对比、方法带实测数字、未验项。旧图开工前截 baseline、不交付时补造；渲染器守卫 fail-closed 拒绝伪造对比。 |
+
+| [user-update-image](skills/user-update-image/SKILL.md) | 用户更新图：纯文字更新日志/群通知没人看。面向用户的进度跟进、反馈、更新说明默认出图（一张，不够编号多张）：更新了什么/怎么获取（步骤+二维码）/修了什么/下一步，大字易读、大白话、真实截图标注来源、大圆角真连续曲率卡片（超椭圆+覆盖率抗锯齿，放大审计），渲染器守卫 fail-closed 带去 AI 味禁用词。 |
 
 | [human-voice](skills/human-voice/SKILL.md) | Human Voice（人味）：术语堆、分号长句、总结腔，没人这样说话。像真人工程师写的——结论先行、短句、大白话、数字给实测。GitHub 评论/PR/Issue/commit、汇报、聊天默认用；带一个小检查脚本抓明显 AI 味。 |
 

@@ -9,7 +9,8 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
+This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
+本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
 
 A personal stack of agent skills for **software development and agent workflows** — each one built to solve a real pain point hit while shipping products with AI agents. Not a template gallery: every skill here earned its place by being used.
 
@@ -23,6 +24,8 @@ Life-domain skills (resumes, photos, content) live in their own repos. songstack
 | [document-skill](skills/document-skill/SKILL.md) | Documents as a lottery: same prompt, random format every time, and context/thinking leaking into the deliverable. Fixed template library per scenario, personalized adaptation (school templates, covers, crests), zero-annotation submissions, Word+PDF pairs, page-by-page verification. |
 
 | [one-image-report](skills/one-image-report/SKILL.md) | Agent reports nobody reads: long text, evidence scattered, before-state never captured. Default delivery form is a visual summary (one image, or numbered few): headline conclusion, multi-size real screenshots with source labels, honest before/after, method with measured numbers, unverified items. Baseline screenshots are captured before fixing, not reconstructed at delivery; a fail-closed renderer refuses fake comparisons. |
+
+| [user-update-image](skills/user-update-image/SKILL.md) | Update notes nobody reads: plain-text changelogs and group notices users skim past. User-facing progress/feedback/release notes default to one clear image (numbered few if needed): what changed, how to get it (steps + QR), what was fixed, what is next — big type, plain words, real screenshots with source labels, large-radius continuous-curvature cards (superellipse + coverage AA, zoom-audited), fail-closed renderer with anti-jargon guard. |
 
 | [human-voice](skills/human-voice/SKILL.md) | Agent writing nobody talks like: jargon stacks, semicolon chains, summary voice. Write like a real engineer — conclusion first, short sentences, plain words, measured numbers. Default for GitHub comments/PRs/issues/commits, reports, and chat; includes a small checker that flags the obvious tells. |
 
