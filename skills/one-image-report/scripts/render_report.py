@@ -29,6 +29,15 @@ def main(cfg_path, out_path):
     for s in cfg.get("shots", []):
         assert s.get("source") in ("真机","沙盒","桌面"), f"截图 source 必填: {s}"
         assert os.path.exists(s["path"]), f"截图不存在: {s['path']}"
+        # screenshot-text relevance audit: caption must match
+        # the actual surface in the filename (dark/light/desk/...)
+        fn, lab = os.path.basename(s["path"]).lower(), s.get("label","")
+        for tok, words in [("dark",("深","dark")),("light",("浅","light")),
+                           ("desk",("桌面","desk")),("phone",("手机","phone")),
+                           ("detail",("详情","detail")),("landscape",("横屏","landscape"))]:
+            if tok in fn:
+                assert any(w in lab.lower() for w in words), f"截图与文字不相关: {fn} vs label {lab}"
+        if s["source"] == "桌面": assert "desk" in fn, f"桌面标注须桌面截图: {fn}"
     for fx in cfg.get("fixes", []):
         assert fx.get("before") or fx.get("no_before"), "前后对比须真实旧图或显式 no_before"
         if fx.get("before"): assert os.path.exists(fx["before"])
@@ -49,6 +58,15 @@ def main(cfg_path, out_path):
         sw = (cw - (cols-1)*24)//cols
         rows = [shots[i:i+cols] for i in range(0, len(shots), cols)]
         h += 80 + sum(max(shot_h(s["path"], sw) for s in r) + 60 for r in rows) + 72
+        # screenshot-text relevance audit: caption must match
+        # the actual surface in the filename (dark/light/desk/...)
+        fn, lab = os.path.basename(s["path"]).lower(), s.get("label","")
+        for tok, words in [("dark",("深","dark")),("light",("浅","light")),
+                           ("desk",("桌面","desk")),("phone",("手机","phone")),
+                           ("detail",("详情","detail")),("landscape",("横屏","landscape"))]:
+            if tok in fn:
+                assert any(w in lab.lower() for w in words), f"截图与文字不相关: {fn} vs label {lab}"
+        if s["source"] == "桌面": assert "desk" in fn, f"桌面标注须桌面截图: {fn}"
     for fx in cfg.get("fixes", []):
         h += 70 + 700 + text_h(fx.get("note",""), 38) + 48
     h += 80 + sum(text_h(m, 40)+16 for m in cfg.get("methods", [])) + 72
