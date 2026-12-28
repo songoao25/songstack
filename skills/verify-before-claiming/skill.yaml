@@ -1,0 +1,30 @@
+name: verify_before_claiming
+title: Verify Before You Claim
+description: Check the authoritative source before you state that something does not exist, was delivered, was deleted, belongs to the user, that on-device work has started, or when work will be delivered.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-f8ed74a9-452d-a3fc-b5d8-a791d449f7d5
+  - 929f5d6c-5549-4300-b5a8-309057a6f56b
+  - assistant-msg-61f8cf3c-e492-8fa3-ea68-f532453ee453
+  - 9abc901e-e4cc-4d30-9398-fd523dfec310
+  - assistant-msg-3ba060f3-82f6-04e1-61cc-04a61ba0fbb7
+  - 44c7a08c-a238-4056-871f-a560fb0dcb10
+  - assistant-msg-c0161aaa-337e-4845-86a1-ac7d23a44d5f
+  - message:9b819d52-8011-4a7f-a5e1-f295be505823
+  - message:18037793-36fb-47b3-ba90-0269899ac88b
+  - message:842c6529-ff47-4887-b702-a09387bf5289
+  - message:36dfd072-e339-4c87-80f2-9eec07074f8b
+  - message:d6a91796-ff46-4b13-9e5a-f562b28f5ae7
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one later absence, delivery, deletion, ownership or on-device started claim is checked against its authoritative source or the device screen before being stated, with no user correction that a claimed absence, delivery, deletion, ownership or running task was wrong. A later delivery date is quoted only with its delivery definition, blockers and unknowns, what makes the fast end possible and what breaks it, and bounds the user set are evaluated inside rather than replaced with safer options.
+    window_days: 30
+  needs_review: false
+  rationale: 'Claims kept being stated without the authoritative check: tools and support said not to exist, deliveries and deletions reported from the wrong store, a site audited as belonging to the user, on device work reported started while the app was unopened, and delivery dates offered with no evaluation. This skill names the check each claim type needs before it is stated.'
+  review_after: '2027-01-27T08:26:00+00:00'
+  reviewed_at: '2026-12-28T08:26:00+00:00'
+  run_id: sirun_a2315df376c24af6a66e28652263ef46

@@ -1,0 +1,22 @@
+name: sealed_evaluation
+title: Sealed Evaluation
+description: Report a formal score only from a fresh unseen test set with frozen rules and independent truth.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-7ac5cece
+  - 36c21a68
+  - assistant-msg-0d7b9d25
+  - assistant-msg-0ec2b575
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one later formal evaluation uses a fresh sealed set with rules frozen before the run and reports the set source, the truth source, and the limits, with no user correction that a development set score was presented as a formal score.
+    window_days: 30
+  needs_review: false
+  rationale: The user set a sealed closed book standard and the same evaluation errors recurred in the window. Development set results of 18 of 18 and 30 of 30 were treated as scores until corrected to open book readings, a formal sealed run was needed to replace them, and the F9 repeal miss was first explained with a wrong no snapshot story when the classifier had called a nonexistent function and defaulted. No skill covers the sealed method and skill search returned only unrelated skills.
+  review_after: 2026-12-28T23:33:09.397560+00:00
+  reviewed_at: 2026-11-28T23:33:09.397560+00:00
+  run_id: sirun_d6bd9e663eb543aeb4f11cf298af013a

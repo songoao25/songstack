@@ -3,3 +3,11 @@ document-skill
 one-image-report
 human-voice
 user-update-image
+in-your-own-words
+verify-before-claiming
+sealed-evaluation
+pages-deploy-branch-safety
+quota-costly-operation-guard
+apple-motion
+high-aesthetic-cards
+sculta

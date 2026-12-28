@@ -1,0 +1,20 @@
+name: pages_deploy_branch_safety
+title: Pages Deploy Branch Safety
+description: Deploy a Cloudflare Pages preview or production build only with an explicit branch and verify the live target afterwards.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - assistant-msg-8fd09624
+  - assistant-msg-fa77208a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The retired skill leaves active discovery and later preview deploys still use an explicit non-main branch with the live target verified under the merged skill, with no user correction that a preview landed on production.
+    window_days: 30
+  needs_review: false
+  rationale: 'Retirement half of the consolidation: the branch-safety method now lives in app_creation_rendered_acceptance, so this standalone document is superseded and must leave active discovery in the same batch.'
+  review_after: 2026-12-30T07:34:09.901596+00:00
+  reviewed_at: 2026-11-30T07:34:09.901596+00:00
+  run_id: sirun_0889414984dc46bc8170eab12e982d5c

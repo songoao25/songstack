@@ -1,0 +1,45 @@
+name: quota_costly_operation_guard
+title: Quota Costly Operation Guard
+description: Design quota out at architecture stage, count every copy and recurring round, monitor every metered dimension from ten percent upward, and stop fast burn pending user review.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-ea8cbadd-c657-457b-8075-7309becadb71
+  - quota_costly_operation_guard:395dac29b28b94438331e86fef3042d09670d3f7f5bfdbb07e0e235b7f77a1ad
+  - message:757870b8-7e74-407d-8f7a-ea497a95a71d
+  - message:4702e183-7a0c-47bc-b285-b90d840223a5
+  - assistant-msg-01a2844f-a3a2-7915-ac3f-568581783602
+  - assistant-msg-01a28451-5267-7ff9-aba8-5a0e203d2210
+  - message:5d66a6e0-f322-4e98-aa3c-5834f164a3af
+  - message:021f7260-afa6-46a3-be15-8a67dd66c5f3
+  - message:dc8c8ea8-6804-4753-a756-3d38e987a9a4
+  - assistant-msg-01a28794-551d-77cd-9d6e-104dfbeae7b8
+  - assistant-msg-01a28796-3342-7bf4-80e6-3b0d4ae4dcde
+  - message:12306f31-aaf8-4aec-8f74-a7ed622f6288
+  - message:af86f968-092a-4163-9240-72fca1cab316
+  - message:0a5921fb-60be-4113-9bab-80e30f656aa1
+  - message:ed1cb042-f16a-4ea0-9b05-d799d6c5d3fe
+  - message:072b8dda-7b79-4577-9a93-80cab9b5765e
+  - message:f1635826-c5c3-4c8f-8c78-8deb1f1acb40
+  - message:fc481805-5461-4576-8d5f-dde047112755
+  - message:a19fb47a-ce9e-4a22-a9ae-70af5c37e202
+  - message:eccb903e-88c8-40b1-9084-00b088c8429c
+  - message:2213f07b-1e13-4762-8b4a-d773877ce386
+  - message:031d424c-c7a4-4942-bf3e-6f0f319e35fc
+  - message:3293a940-bb51-4180-8582-ce1d92ca48b3
+  - message:12a68c27-92b5-42a2-969b-aee5d01368f0
+  - message:e708c42e-640b-4549-852b-0b62b27b0d8a
+  - message:be1c3e45-fc31-46cc-a625-0ba84adf7ce8
+  - message:1aa91223-6458-4655-a686-9436e7bcd904
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later work prices architecture before building, prefers zero quota shapes, counts staging, test, patrol and mail retention copies in the same budget as production, caps batches with a hard stop near the limit, syncs by difference, gates bulk scripts inside the run, and warns before large operations outside standing authorisation. Every metered dimension is watched from ten percent upward with top writers named, frequency itself is budgeted and attributed, a pause order stops every background burner with the remainder reserved for users before frequencies are rebalanced, fast burn is located, stopped and resumed only after user review, and mail copies are counted per recipient with retention routed off the metered send and exactly one copy per destination proven.
+    window_days: 30
+  needs_review: false
+  rationale: 'This skill exists because quota kept being discovered after it burned: verification patrols writing most of a day quota, alerts arriving every few minutes while the real burn went unattributed, a realtime cache spending half a daily allowance before the user heard from the provider, test work exhausting a quota with no warning, whole table sync rewrites, bulk scripts that never passed a gate, and blind copy retention multiplying one message into several metered sends. It makes cost a design input instead of a surprise.'
+  review_after: '2027-01-26T07:52:00+00:00'
+  reviewed_at: '2026-12-27T07:52:00+00:00'
+  run_id: sirun_a6f53956455846a4a7225393c7bddb9a
