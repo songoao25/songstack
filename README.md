@@ -68,3 +68,15 @@ Every skill here is verified against each vendor's official documentation and
 installs with zero user adaptation: DSH, Claude Code, Codex, Gemini CLI,
 shipped adapters. `./install.sh` installs into all of them at once.
 No skill merges without meeting this standard (see INSTALL.md).
+
+## Community contributions
+
+<!-- COMMUNITY-CREDITS:START -->
+
+Thank you to everyone who has helped through code, reports, testing, ideas and thoughtful questions. Useful work can be recognized even when the original PR was not merged; these are not Git commit-author statistics.
+
+No external contribution credits have been verified for this record yet. Useful issues and pull requests are welcome.
+
+[Contribution records & evidence](CONTRIBUTORS.md) · [Contributing guide](CONTRIBUTING.md)
+
+<!-- COMMUNITY-CREDITS:END -->
