@@ -56,3 +56,15 @@ notes 注入、待办排序、销售汇总、去重保序。完整报告：
 - 一个 skill，一个痛点。没有真实失败在后面，就不收。
 - 流程纪律在 skill，运行时在 harness。skill 保持可移植。
 - 证据胜过声称：验证步骤是每个流程的一部分。
+
+## 社区贡献与致谢
+
+<!-- COMMUNITY-CREDITS:START -->
+
+感谢每一位通过代码、报告、测试、建议和有价值的问题帮助项目的人。未直接合并的 PR 也可以获得如实致谢；这不是 Git 提交作者统计。
+
+目前尚无核实的外部贡献记录。欢迎通过 Issue 或 PR 分享你的发现。
+
+[贡献依据与记录](CONTRIBUTORS.md) · [贡献指南](CONTRIBUTING.md)
+
+<!-- COMMUNITY-CREDITS:END -->
