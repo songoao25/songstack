@@ -1,3 +1,8 @@
+---
+name: apple-motion
+description: 苹果动效体系操作手册：三弹簧（smooth/snappy/bouncy）参数与用法。做任何动效、过渡、手势、弹窗、列表增删时加载，不凭印象写缓动曲线。
+---
+
 # apple-motion — Agent 操作手册
 
 > 本文件是给任何 Agent 用的操作手册。读完它就能直接按苹果动效体系做项目，不用再翻整个仓库。仓库是本源（参数与代码的唯一事实来源），本 Skill 是接口。
