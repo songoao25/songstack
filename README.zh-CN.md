@@ -28,7 +28,15 @@ This project and all of the author's open-source projects are licensed under MIT
 
 | [human-voice](skills/human-voice/SKILL.md) | Human Voice（人味）：术语堆、分号长句、总结腔，没人这样说话。像真人工程师写的——结论先行、短句、大白话、数字给实测。GitHub 评论/PR/Issue/commit、汇报、聊天默认用；带一个小检查脚本抓明显 AI 味。 |
 
-后续迁入：先复述再动手、声称前验证、密封评测、部署分支安全、额度守卫等日常 agent 工作中沉淀的 skill，清理到可公开后逐个进来。
+| [apple-motion](skills/apple-motion/SKILL.md) | 苹果式动效：三弹簧参数，不手调缓动。 |
+| [in-your-own-words](skills/in-your-own-words/SKILL.md) | 动手前先用自己的话复述需求。 |
+| [pages-deploy-branch-safety](skills/pages-deploy-branch-safety/SKILL.md) | Pages 部署前写明预览/生产与确切分支。 |
+| [quota-costly-operation-guard](skills/quota-costly-operation-guard/SKILL.md) | 额度昂贵操作执行前守卫。 |
+| [sculta](skills/sculta/SKILL.md) | 无头 3D 多面体建模。 |
+| [sealed-evaluation](skills/sealed-evaluation/SKILL.md) | 评测前冻结评分规则与题集。 |
+| [verify-before-claiming](skills/verify-before-claiming/SKILL.md) | 声称完成前先拿证据验证。 |
+
+后续迁入：清理到可公开后逐个进来。
 
 ## 实测证据：IntentLoop 对比（2026-12-21，开发集）
 

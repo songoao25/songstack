@@ -1,3 +1,8 @@
+---
+name: sealed-evaluation
+description: Sealed evaluation — freeze scoring rules, pass mark and test set before running; change nothing after the run starts.
+---
+
 # Sealed Evaluation
 
 ## Freeze the rules before you run

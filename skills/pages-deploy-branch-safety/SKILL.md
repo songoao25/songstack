@@ -1,3 +1,8 @@
+---
+name: pages-deploy-branch-safety
+description: Cloudflare Pages deploy safety — name preview vs production and the exact branch in the command before deploying.
+---
+
 # Pages Deploy Branch Safety
 
 ## Name the target before you deploy

@@ -28,7 +28,15 @@ Life-domain skills (resumes, photos, content) live in their own repos. songstack
 
 | [human-voice](skills/human-voice/SKILL.md) | Agent writing nobody talks like: jargon stacks, semicolon chains, summary voice. Write like a real engineer — conclusion first, short sentences, plain words, measured numbers. Default for GitHub comments/PRs/issues/commits, reports, and chat; includes a small checker that flags the obvious tells. |
 
-More skills migrate in as they are cleaned up for public use: restate-before-acting, verify-before-claiming, sealed evaluation, deploy branch safety, quota guards, and others from daily agent work.
+| [apple-motion](skills/apple-motion/SKILL.md) | Apple-style motion: three spring parameters, no hand-tuned easing. |
+| [in-your-own-words](skills/in-your-own-words/SKILL.md) | Restate the request in your own words before acting. |
+| [pages-deploy-branch-safety](skills/pages-deploy-branch-safety/SKILL.md) | Name preview vs production and the exact branch before a Pages deploy. |
+| [quota-costly-operation-guard](skills/quota-costly-operation-guard/SKILL.md) | Guard quota-costly operations before they run. |
+| [sculta](skills/sculta/SKILL.md) | Headless 3D polyhedral modeling. |
+| [sealed-evaluation](skills/sealed-evaluation/SKILL.md) | Freeze scoring rules and test set before evaluating. |
+| [verify-before-claiming](skills/verify-before-claiming/SKILL.md) | Verify with evidence before claiming completion. |
+
+More skills migrate in as they are cleaned up for public use.
 
 ## Evidence: IntentLoop benchmark (2026-12-21, dev set)
 
